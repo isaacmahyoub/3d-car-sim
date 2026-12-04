@@ -1,4 +1,4 @@
-# 3D 3D Car Simulation
+# 3D Car Simulation
 
 A 3D interactive car simulation built using C++ and OpenGL (GLUT). The project implements fundamental computer graphics concepts including hierarchical modeling, lighting, smooth shading, transformations, and custom physics-based collision resolution.
 
