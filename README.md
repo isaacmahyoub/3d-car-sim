@@ -22,7 +22,26 @@ A 3D interactive car simulation built using C++ and OpenGL (GLUT). The project i
 * **Primitives Used:** Scaled Cubes for car chassis/lamp posts, Spheres for light bulbs/wheel hubs, and Toruses for rubber tires.
 
 
-## Team Members
-* Isaac Mahyoub Abdullah Abdulkhaliq
-* Muayad Abdulghani Abdullah Abdulkhaliq
 
+## 👥 Project Contributors
+
+We would like to thank everyone who contributed to this project.
+
+<table align="center">
+  <tr>
+    <td align="center">
+      <a href="https://github.com/isaacmahyoub">
+        <img src="https://github.com/isaacmahyoub.png" width="100px;" alt="Isaac"/>
+        <br />
+        <b>Isaac Mahyoub</b>
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/muayad-abdalghani">
+        <img src="https://github.com/muayad-abdalghani.png" width="100px;" alt="Muayad"/>
+        <br />
+        <b>Muayad Abdulghani</b>
+      </a>
+    </td>
+  </tr>
+</table>
